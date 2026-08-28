@@ -1,6 +1,7 @@
 export const FIVERR_URL = "https://www.fiverr.com/sellers/teddy_bb/";
 
 export const BRAND = {
+  studio: "Tiblings Studio",
   wordmark: "TEDDY JUBU",
   short: "TEDDY",
   person: "Teddy Jubu",
