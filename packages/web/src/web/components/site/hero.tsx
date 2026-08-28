@@ -1,3 +1,4 @@
+import { GridDistortion } from "./grid-distortion";
 import { Starfield } from "./starfield";
 import { LiveClock } from "./primitives";
 import { BRAND, FIVERR_URL } from "./content";
@@ -5,6 +6,14 @@ import { BRAND, FIVERR_URL } from "./content";
 export function Hero() {
   return (
     <section id="top" className="glow-bottom relative min-h-[100svh] overflow-hidden">
+      <GridDistortion
+        imageSrc="/grid-distortion-texture.svg"
+        grid={12}
+        mouse={0.08}
+        strength={0.13}
+        relaxation={0.92}
+        className="hero-distortion z-[1]"
+      />
       <Starfield />
 
       <div
