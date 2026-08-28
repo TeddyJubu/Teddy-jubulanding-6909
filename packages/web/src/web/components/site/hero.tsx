@@ -8,7 +8,7 @@ export function Hero() {
     <section id="top" className="glow-bottom relative min-h-[100svh] overflow-hidden">
       <GridDistortion
         imageSrc="/grid-distortion-texture.svg"
-        grid={12}
+        grid={14}
         mouse={0.08}
         strength={0.13}
         relaxation={0.92}
