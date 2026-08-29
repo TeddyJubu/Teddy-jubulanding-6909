@@ -55,7 +55,7 @@ export function Hero() {
         </div>
 
         <div className="pb-0">
-          <div className="hero-copy mb-8 flex max-w-[680px] flex-col items-center gap-4 text-center sm:mb-10 sm:ml-auto sm:items-end sm:text-right">
+          <div className="hero-copy mx-auto mb-8 flex max-w-[680px] flex-col items-center gap-4 text-center sm:mb-10">
             <h1 className="max-w-[660px] text-[clamp(26px,3.1vw,44px)] font-normal leading-[1.02] text-white">
               {BRAND.tagline}
             </h1>
