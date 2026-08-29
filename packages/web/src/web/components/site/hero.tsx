@@ -22,6 +22,7 @@ export function Hero() {
           className="hero-constellation-frame"
         />
       </div>
+      <div aria-hidden className="hero-flare-glow pointer-events-none absolute inset-x-0 bottom-0 z-[3]" />
       <Starfield />
 
       <div
