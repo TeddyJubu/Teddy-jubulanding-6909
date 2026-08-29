@@ -12,7 +12,6 @@ import {
   Search,
 } from "lucide-react";
 import { Reveal, SectionHead } from "./primitives";
-import { Starfield } from "./starfield";
 
 const SIDEBAR = [
   { icon: LayoutGrid, label: "Runs", active: true },
@@ -35,8 +34,6 @@ const TAGS = ["logged", "retryable", "auditable"];
 export function AgentFlow() {
   return (
     <section className="glow-bottom relative overflow-hidden pt-[13vh]">
-      <Starfield density={0.00012} />
-
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="Agent runs"

@@ -1,6 +1,5 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
-import { Starfield } from "./starfield";
 import { STATEMENT } from "./content";
 
 function Word({
@@ -31,7 +30,6 @@ export function Statement() {
 
   return (
     <section className="glow-soft relative overflow-hidden">
-      <Starfield density={0.00012} />
       <div ref={ref} className="relative z-10 mx-auto max-w-[900px] px-6 py-[16vh]">
         <p className="flex flex-wrap justify-center text-center font-display text-[clamp(22px,3.2vw,38px)] font-light leading-[1.28] text-white">
           {words.map((word, i) => (

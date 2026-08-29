@@ -49,6 +49,34 @@
   }
 }
 
+:where(#top, #services, #process, #proof, #faq, #start) {
+  scroll-margin-top: 6rem;
+}
+
+:where(a, button):focus-visible {
+  outline: 2px solid var(--color-blue-soft);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 60;
+  transform: translateY(-160%);
+  border-radius: 999px;
+  background: #fff;
+  padding: 0.65rem 1rem;
+  color: #000;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: transform 150ms ease-out;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
 @utility eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
@@ -109,37 +137,13 @@
   mix-blend-mode: screen;
 }
 
-.hero-flare-glow {
-  position: absolute;
-  right: -16%;
-  bottom: 0;
-  left: -16%;
-  height: 78%;
-  background: radial-gradient(
-      ellipse 28% 24% at 50% 100%,
-      rgba(255, 214, 170, 0.5),
-      rgba(255, 142, 64, 0.2) 42%,
-      transparent 70%
-    ),
-    radial-gradient(
-      ellipse 60% 65% at 50% 100%,
-      rgba(255, 112, 38, 0.22),
-      transparent 72%
-    );
-  opacity: 0.8;
-  filter: blur(14px);
-  mix-blend-mode: screen;
-}
-
 .hero-constellation-frame {
-  position: relative;
-  z-index: 0;
   display: block;
-  width: 100% !important;
-  height: 100% !important;
+  width: 100%;
+  height: 100%;
   border: 0;
   pointer-events: none;
-  filter: saturate(0.78) brightness(0.72);
+  filter: saturate(0.72) brightness(0.72);
 }
 
 @media (max-width: 640px) {
@@ -150,7 +154,23 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-constellation {
-    opacity: 0.14;
+    opacity: 0;
+  }
+  .hero-constellation-frame {
+    visibility: hidden;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-drift,
+  .animate-pulse-dot,
+  .animate-spin-slow {
+    animation: none;
+  }
+  .skip-link {
+    transition: none;
   }
 }
 

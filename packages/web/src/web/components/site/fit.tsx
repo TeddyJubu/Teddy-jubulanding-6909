@@ -1,12 +1,10 @@
 import { Check, X } from "lucide-react";
 import { Reveal, SectionHead } from "./primitives";
-import { Starfield } from "./starfield";
 import { FIT } from "./content";
 
 export function Fit() {
   return (
     <section className="glow-soft relative overflow-hidden py-[13vh]">
-      <Starfield density={0.0001} />
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="Best fit"

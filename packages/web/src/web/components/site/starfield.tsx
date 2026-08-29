@@ -18,6 +18,21 @@ export function Starfield({ density = 0.00016 }: { density?: number }) {
 
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
+    let t = 0;
+    const render = () => {
+      t += 1;
+      ctx.clearRect(0, 0, width, height);
+      for (const s of stars) {
+        s.y += s.vy;
+        if (s.y < -2) s.y = height + 2;
+        const alpha = s.a + Math.sin(t * s.tw * 6) * 0.28;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${190 + Math.floor(s.r * 40)}, 215, 255, ${Math.max(0.05, alpha)})`;
+        ctx.fill();
+      }
+    };
+
     const build = () => {
       width = canvas.clientWidth;
       height = canvas.clientHeight;
@@ -33,26 +48,17 @@ export function Starfield({ density = 0.00016 }: { density?: number }) {
         tw: Math.random() * 0.015 + 0.003,
         vy: -(Math.random() * 0.06 + 0.01),
       }));
+      render();
     };
 
-    let t = 0;
     const draw = () => {
-      t += 1;
-      ctx.clearRect(0, 0, width, height);
-      for (const s of stars) {
-        s.y += s.vy;
-        if (s.y < -2) s.y = height + 2;
-        const alpha = s.a + Math.sin(t * s.tw * 6) * 0.28;
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${190 + Math.floor(s.r * 40)}, 215, 255, ${Math.max(0.05, alpha)})`;
-        ctx.fill();
-      }
+      render();
       raf = requestAnimationFrame(draw);
     };
 
     build();
-    draw();
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!prefersReducedMotion) draw();
 
     const ro = new ResizeObserver(build);
     ro.observe(canvas);

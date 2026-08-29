@@ -1,4 +1,3 @@
-import { Starfield } from "./starfield";
 import { BRAND, FIVERR_URL } from "./content";
 
 const COLUMNS = [
@@ -15,7 +14,7 @@ const COLUMNS = [
     title: "Work with me",
     links: [
       { label: "Fiverr profile", href: FIVERR_URL },
-      { label: "Start a project", href: FIVERR_URL },
+      { label: "Send a workflow", href: FIVERR_URL },
     ],
   },
 ];
@@ -23,7 +22,6 @@ const COLUMNS = [
 export function Footer() {
   return (
     <footer className="glow-soft relative overflow-hidden pt-[11vh]">
-      <Starfield density={0.00008} />
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <div className="grid gap-12 border-b border-line pb-14 md:grid-cols-[1.3fr_repeat(2,minmax(0,1fr))]">
           <div>

@@ -1,11 +1,9 @@
 import { Eyebrow, Reveal } from "./primitives";
-import { Starfield } from "./starfield";
 import { PROCESS, FIVERR_URL } from "./content";
 
 export function Process() {
   return (
     <section id="process" className="glow-soft relative overflow-hidden py-[13vh]">
-      <Starfield density={0.0001} />
       <div className="relative z-10 mx-auto grid max-w-[1160px] gap-14 px-6 md:grid-cols-2 md:items-start">
         <div className="md:sticky md:top-28">
           <Reveal>
@@ -29,7 +27,7 @@ export function Process() {
               rel="noreferrer noopener"
               className="mt-8 inline-flex h-11 items-center rounded-full bg-white px-6 text-[14px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
             >
-              Start a project
+              Send me your workflow
             </a>
           </Reveal>
         </div>

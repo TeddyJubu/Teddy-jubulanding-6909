@@ -1,6 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
 import { Eyebrow, Reveal } from "./primitives";
-import { Starfield } from "./starfield";
 import { FIVERR_URL } from "./content";
 
 const CHECKS = [
@@ -12,8 +11,6 @@ const CHECKS = [
 export function Cta() {
   return (
     <section id="start" className="glow-bottom relative overflow-hidden pt-[13vh]">
-      <Starfield density={0.00012} />
-
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <div className="text-center">
           <Reveal>
@@ -32,7 +29,7 @@ export function Cta() {
                 rel="noreferrer noopener"
                 className="inline-flex h-12 items-center gap-2 rounded-full bg-white px-7 text-[15px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_44px_-6px_rgba(196,166,255,0.85)]"
               >
-                Start on Fiverr
+                Send me your workflow
                 <ArrowUpRight className="size-4" />
               </a>
             </div>

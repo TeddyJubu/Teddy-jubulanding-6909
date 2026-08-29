@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { ConstellationField } from "@designcodeio/threeui/components/ConstellationField";
 import "@designcodeio/threeui/style.css";
 import { Starfield } from "./starfield";
@@ -5,9 +6,20 @@ import { LiveClock } from "./primitives";
 import { BRAND, FIVERR_URL } from "./content";
 
 export function Hero() {
+  const constellationRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const frame = constellationRef.current?.querySelector("iframe");
+    if (frame) frame.tabIndex = -1;
+  }, []);
+
   return (
     <section id="top" className="glow-bottom relative min-h-[100svh] overflow-hidden">
-      <div aria-hidden className="hero-constellation pointer-events-none absolute inset-0 z-[1]">
+      <div
+        ref={constellationRef}
+        aria-hidden
+        className="hero-constellation pointer-events-none absolute inset-0 z-[1]"
+      >
         <ConstellationField
           variant="connectivity-graph"
           mode="light"
@@ -22,7 +34,6 @@ export function Hero() {
           className="hero-constellation-frame"
         />
       </div>
-      <div aria-hidden className="hero-flare-glow pointer-events-none absolute inset-x-0 bottom-0 z-[3]" />
       <Starfield />
 
       <div
@@ -44,9 +55,12 @@ export function Hero() {
         </div>
 
         <div className="pb-0">
-          <div className="mb-4 flex flex-col items-end gap-3 text-right sm:mb-6">
-            <p className="font-display text-[clamp(15px,1.5vw,22px)] font-normal text-white/90">
+          <div className="hero-copy mb-8 flex max-w-[680px] flex-col items-center gap-4 text-center sm:mb-10 sm:ml-auto sm:items-end sm:text-right">
+            <h1 className="max-w-[660px] text-[clamp(30px,4.4vw,58px)] font-normal leading-[0.98] text-white">
               {BRAND.tagline}
+            </h1>
+            <p className="max-w-[430px] text-[14px] leading-[1.55] text-muted">
+              Practical agents and automations for research, support, reporting, and lead work.
             </p>
             <a
               href={FIVERR_URL}
@@ -54,15 +68,16 @@ export function Hero() {
               rel="noreferrer noopener"
               className="inline-flex h-11 items-center rounded-full bg-white px-6 text-[14px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
             >
-              Tell me what to automate
+              Send me your workflow
             </a>
           </div>
-          <h1
+          <div
+            aria-hidden
             className="wordmark w-full text-center leading-[0.8]"
             style={{ fontSize: "clamp(52px, 13.2vw, 196px)" }}
           >
             {BRAND.wordmark}
-          </h1>
+          </div>
         </div>
       </div>
     </section>

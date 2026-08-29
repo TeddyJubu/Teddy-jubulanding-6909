@@ -21,7 +21,7 @@ export function Nav() {
   return (
     <div className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4">
       <nav
-        className={`pointer-events-auto flex w-full max-w-[980px] items-center justify-between gap-4 rounded-full border px-4 py-2 transition-all duration-500 sm:px-5 ${
+        className={`pointer-events-auto flex w-full max-w-[980px] items-center justify-between gap-4 rounded-full border px-4 py-2 transition-[background-color,border-color,box-shadow] duration-500 sm:px-5 ${
           solid
             ? "border-line bg-black/70 backdrop-blur-xl"
             : "border-transparent bg-transparent"
@@ -47,7 +47,7 @@ export function Nav() {
           rel="noreferrer noopener"
           className="inline-flex h-9 items-center rounded-full bg-white px-4 text-[13px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_34px_-6px_rgba(196,166,255,0.8)]"
         >
-          Start on Fiverr
+          Send a workflow
         </a>
       </nav>
     </div>

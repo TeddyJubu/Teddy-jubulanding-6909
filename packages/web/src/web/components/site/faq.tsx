@@ -2,7 +2,6 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Mail, Plus } from "lucide-react";
 import { Reveal, SectionHead } from "./primitives";
-import { Starfield } from "./starfield";
 import { FAQS, FIVERR_URL } from "./content";
 
 export function Faq() {
@@ -10,7 +9,6 @@ export function Faq() {
 
   return (
     <section id="faq" className="glow-soft relative overflow-hidden py-[13vh]">
-      <Starfield density={0.0001} />
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="FAQ"
@@ -22,11 +20,16 @@ export function Faq() {
           <div className="card-surface overflow-hidden rounded-2xl">
             {FAQS.map((item, i) => {
               const isOpen = open === i;
+              const questionId = `faq-question-${i}`;
+              const answerId = `faq-answer-${i}`;
               return (
                 <div key={item.q} className="border-b border-line last:border-b-0">
                   <button
                     type="button"
                     onClick={() => setOpen(isOpen ? null : i)}
+                    id={questionId}
+                    aria-expanded={isOpen}
+                    aria-controls={answerId}
                     className="flex w-full items-center justify-between gap-6 px-5 py-5 text-left transition-colors hover:bg-white/[0.02] sm:px-6"
                   >
                     <span className="text-[15px] text-white">{item.q}</span>
@@ -39,6 +42,9 @@ export function Faq() {
                   <AnimatePresence initial={false}>
                     {isOpen ? (
                       <motion.div
+                        id={answerId}
+                        role="region"
+                        aria-labelledby={questionId}
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}

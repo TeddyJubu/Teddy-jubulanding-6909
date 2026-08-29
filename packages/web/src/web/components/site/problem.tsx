@@ -1,11 +1,9 @@
 import { Eyebrow, Reveal } from "./primitives";
-import { Starfield } from "./starfield";
 import { PROBLEMS } from "./content";
 
 export function Problem() {
   return (
     <section className="glow-soft relative overflow-hidden py-[13vh]">
-      <Starfield density={0.00012} />
       <div className="relative z-10 mx-auto grid max-w-[1160px] gap-14 px-6 md:grid-cols-[0.85fr_1fr] md:items-start">
         <div className="md:sticky md:top-28">
           <Reveal>

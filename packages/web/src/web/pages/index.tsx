@@ -15,6 +15,9 @@ import { Footer } from "../components/site/footer";
 function Index() {
   return (
     <main className="relative bg-black">
+      <a href="#top" className="skip-link">
+        Skip to content
+      </a>
       <Nav />
       <Hero />
       <Statement />

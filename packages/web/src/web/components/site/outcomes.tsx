@@ -1,5 +1,4 @@
 import { Reveal, SectionHead } from "./primitives";
-import { Starfield } from "./starfield";
 import { OUTCOMES } from "./content";
 
 const SIGNALS = [
@@ -11,7 +10,6 @@ const SIGNALS = [
 export function Outcomes() {
   return (
     <section className="glow-bottom relative overflow-hidden py-[13vh]">
-      <Starfield density={0.00012} />
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="Outcomes"
