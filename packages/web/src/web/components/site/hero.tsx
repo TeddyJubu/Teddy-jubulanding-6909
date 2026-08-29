@@ -3,7 +3,7 @@ import { ConstellationField } from "@designcodeio/threeui/components/Constellati
 import "@designcodeio/threeui/style.css";
 import { Starfield } from "./starfield";
 import { LiveClock } from "./primitives";
-import { BRAND, FIVERR_URL } from "./content";
+import { BRAND } from "./content";
 
 export function Hero() {
   const constellationRef = useRef<HTMLDivElement | null>(null);
@@ -56,17 +56,9 @@ export function Hero() {
 
         <div className="pb-0">
           <div className="hero-copy mb-8 flex max-w-[680px] flex-col items-center gap-4 text-center sm:mb-10 sm:ml-auto sm:items-end sm:text-right">
-            <h1 className="max-w-[660px] text-[clamp(30px,4.4vw,58px)] font-normal leading-[0.98] text-white">
+            <h1 className="max-w-[660px] text-[clamp(26px,3.1vw,44px)] font-normal leading-[1.02] text-white">
               {BRAND.tagline}
             </h1>
-            <a
-              href={FIVERR_URL}
-              target="_blank"
-              rel="noreferrer noopener"
-              className="inline-flex h-11 items-center rounded-full bg-white px-6 text-[14px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
-            >
-              Send me your workflow
-            </a>
           </div>
           <div
             aria-hidden
