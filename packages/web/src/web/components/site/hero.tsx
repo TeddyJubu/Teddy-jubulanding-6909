@@ -59,9 +59,6 @@ export function Hero() {
             <h1 className="max-w-[660px] text-[clamp(30px,4.4vw,58px)] font-normal leading-[0.98] text-white">
               {BRAND.tagline}
             </h1>
-            <p className="max-w-[430px] text-[14px] leading-[1.55] text-muted">
-              Practical agents and automations for research, support, reporting, and lead work.
-            </p>
             <a
               href={FIVERR_URL}
               target="_blank"
