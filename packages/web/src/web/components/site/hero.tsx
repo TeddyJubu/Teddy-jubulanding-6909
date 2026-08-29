@@ -1,4 +1,5 @@
-import { GridDistortion } from "./grid-distortion";
+import { ConstellationField } from "@designcodeio/threeui/components/ConstellationField";
+import "@designcodeio/threeui/style.css";
 import { Starfield } from "./starfield";
 import { LiveClock } from "./primitives";
 import { BRAND, FIVERR_URL } from "./content";
@@ -6,14 +7,21 @@ import { BRAND, FIVERR_URL } from "./content";
 export function Hero() {
   return (
     <section id="top" className="glow-bottom relative min-h-[100svh] overflow-hidden">
-      <GridDistortion
-        imageSrc="/grid-distortion-texture.svg"
-        grid={14}
-        mouse={0.08}
-        strength={0.13}
-        relaxation={0.92}
-        className="hero-distortion z-[1]"
-      />
+      <div aria-hidden className="hero-constellation pointer-events-none absolute inset-0 z-[1]">
+        <ConstellationField
+          variant="connectivity-graph"
+          mode="light"
+          speed={1.0}
+          size={0.35}
+          length={1.5}
+          density={1.0}
+          opacity={1.0}
+          hue={0}
+          saturation={1.0}
+          brightness={1.0}
+          className="hero-constellation-frame"
+        />
+      </div>
       <Starfield />
 
       <div
