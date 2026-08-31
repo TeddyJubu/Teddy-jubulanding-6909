@@ -1,4 +1,4 @@
-export const FIVERR_URL = "https://www.fiverr.com/sellers/teddy_bb/";
+export const FIVERR_URL = "https://www.fiverr.com/s/9d2Q5yY";
 
 export const BRAND = {
   studio: "Teddy Jubu",
