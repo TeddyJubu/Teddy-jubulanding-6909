@@ -7,7 +7,7 @@ export const BRAND = {
   short: "TEDDY",
   person: "Teddy Jubu",
   role: "AI agent developer & automation engineer",
-  tagline: "Replace one repetitive operations workflow with a system your team can review and run.",
+  tagline: "Turn one repetitive workflow into a clear system your team can review and run.",
 };
 
 export const STATEMENT =
