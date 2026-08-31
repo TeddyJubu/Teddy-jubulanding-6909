@@ -35,7 +35,7 @@ export function Cta() {
                 rel="noreferrer noopener"
                 className="inline-flex h-12 items-center gap-2 rounded-full bg-white px-7 text-[15px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_44px_-6px_rgba(196,166,255,0.85)]"
               >
-                Send me the workflow
+                Tell me about the workflow
                 <ArrowUpRight className="size-4" />
               </a>
             </div>

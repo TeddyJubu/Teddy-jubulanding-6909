@@ -58,7 +58,7 @@ export function Hero() {
         <div className="pb-0">
           <div className="hero-copy mx-auto mb-8 flex max-w-[700px] flex-col items-center gap-4 text-center sm:mb-10">
             <Eyebrow>For ecommerce &amp; agency operations teams</Eyebrow>
-            <h1 className="max-w-[660px] text-[clamp(26px,3.1vw,44px)] font-normal leading-[1.02] text-white">
+            <h1 className="hero-title max-w-[660px] leading-[1.02] text-white">
               {BRAND.tagline}
             </h1>
             <p className="max-w-[560px] text-[15px] leading-[1.55] text-white/65 sm:text-[16px]">
@@ -73,7 +73,7 @@ export function Hero() {
                 rel="noreferrer noopener"
                 className="inline-flex h-11 items-center gap-2 rounded-full bg-white px-6 text-[14px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
               >
-                Send me the workflow
+                Let's talk
                 <ArrowUpRight className="size-4" />
               </a>
               <a
@@ -84,12 +84,6 @@ export function Hero() {
               >
                 <MessageCircle className="size-4 text-[#25D366]" />
                 Chat on WhatsApp
-              </a>
-              <a
-                href="#process"
-                className="inline-flex h-11 items-center rounded-full border border-white/15 px-5 text-[14px] text-white/75 transition-colors hover:bg-white/[0.06] hover:text-white"
-              >
-                See the build
               </a>
             </div>
             <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-white/35">

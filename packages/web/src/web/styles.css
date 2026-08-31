@@ -49,6 +49,12 @@
   }
 }
 
+.hero-title {
+  font-family: "Inter Variable", Arial, sans-serif;
+  font-size: clamp(26px, 4.525vw, 52px);
+  font-weight: 300;
+}
+
 :where(#top, #services, #process, #proof, #faq, #start) {
   scroll-margin-top: 6rem;
 }

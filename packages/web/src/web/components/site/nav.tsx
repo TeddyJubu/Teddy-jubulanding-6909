@@ -47,7 +47,7 @@ export function Nav() {
           rel="noreferrer noopener"
           className="inline-flex h-9 items-center rounded-full bg-white px-4 text-[13px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_34px_-6px_rgba(196,166,255,0.8)]"
         >
-          Send me the workflow
+          Contact me
         </a>
       </nav>
     </div>
