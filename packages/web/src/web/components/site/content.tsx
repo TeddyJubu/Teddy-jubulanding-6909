@@ -1,4 +1,5 @@
 export const FIVERR_URL = "https://www.fiverr.com/s/9d2Q5yY";
+export const WHATSAPP_URL = "https://wa.link/7zawc7";
 
 export const BRAND = {
   studio: "Teddy Jubu",

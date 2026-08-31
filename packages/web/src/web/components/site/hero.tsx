@@ -3,8 +3,8 @@ import { ConstellationField } from "@designcodeio/threeui/components/Constellati
 import "@designcodeio/threeui/style.css";
 import { Starfield } from "./starfield";
 import { Eyebrow, LiveClock } from "./primitives";
-import { ArrowUpRight } from "lucide-react";
-import { BRAND, FIVERR_URL } from "./content";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
+import { BRAND, FIVERR_URL, WHATSAPP_URL } from "./content";
 
 export function Hero() {
   const constellationRef = useRef<HTMLDivElement | null>(null);
@@ -75,6 +75,15 @@ export function Hero() {
               >
                 Send me the workflow
                 <ArrowUpRight className="size-4" />
+              </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="inline-flex h-11 items-center gap-2 rounded-full border border-[#25D366]/35 bg-[#25D366]/10 px-5 text-[14px] font-medium text-white transition-colors hover:border-[#25D366]/60 hover:bg-[#25D366]/20"
+              >
+                <MessageCircle className="size-4 text-[#25D366]" />
+                Chat on WhatsApp
               </a>
               <a
                 href="#process"
