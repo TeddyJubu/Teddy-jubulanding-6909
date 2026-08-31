@@ -1,4 +1,4 @@
-# Tiblings Studio landing page on the Atmos theme
+# Teddy Jubu landing page on the Atmos theme
 
 Target: replace the page inside /home/user/atmos-clone (port 4200).
 Source structure: today's Fiverr-focused landing page (hero, problem list, 5 services,

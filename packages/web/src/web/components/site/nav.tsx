@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { FIVERR_URL } from "./content";
+import { BRAND, FIVERR_URL } from "./content";
 
 const LINKS = [
-  { label: "Services", href: "#services" },
+  { label: "The build", href: "#services" },
   { label: "How it works", href: "#process" },
   { label: "Proof", href: "#proof" },
   { label: "FAQ", href: "#faq" },
@@ -27,8 +27,8 @@ export function Nav() {
             : "border-transparent bg-transparent"
         }`}
       >
-        <a href="#top" className="font-brand text-[14px] font-semibold tracking-wide text-white">
-          TIBLINGS
+        <a href="#top" className="font-brand text-[14px] font-black tracking-wide text-white">
+          {BRAND.wordmark}
         </a>
         <div className="hidden items-center gap-1 md:flex">
           {LINKS.map((l) => (
@@ -47,7 +47,7 @@ export function Nav() {
           rel="noreferrer noopener"
           className="inline-flex h-9 items-center rounded-full bg-white px-4 text-[13px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_34px_-6px_rgba(196,166,255,0.8)]"
         >
-          Send a workflow
+          Send me the workflow
         </a>
       </nav>
     </div>

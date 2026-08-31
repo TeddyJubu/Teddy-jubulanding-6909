@@ -7,17 +7,18 @@ export function Problem() {
       <div className="relative z-10 mx-auto grid max-w-[1160px] gap-14 px-6 md:grid-cols-[0.85fr_1fr] md:items-start">
         <div className="md:sticky md:top-28">
           <Reveal>
-            <Eyebrow>The problem</Eyebrow>
+            <Eyebrow>Where work gets stuck</Eyebrow>
           </Reveal>
           <Reveal delay={90}>
             <h2 className="mt-5 max-w-[400px] text-[clamp(28px,3.6vw,40px)]">
-              The work repeats. The systems don’t connect.
+              Your team knows what to do. The workflow still depends on copying, chasing, and
+              remembering.
             </h2>
           </Reveal>
           <Reveal delay={170}>
             <p className="mt-5 max-w-[340px] text-[15.5px] leading-[1.55] text-muted">
-              Most teams aren’t short on tools. They’re short on a layer that ties the tools
-              together and does the boring part on its own.
+              When a process repeats across inboxes, sheets, CRMs, storefronts, or project tools,
+              it may be a strong first workflow to build.
             </p>
           </Reveal>
         </div>

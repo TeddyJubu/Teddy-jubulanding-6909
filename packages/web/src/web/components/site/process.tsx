@@ -11,13 +11,13 @@ export function Process() {
           </Reveal>
           <Reveal delay={90}>
             <h2 className="mt-5 max-w-[420px] text-[clamp(28px,3.6vw,40px)]">
-              Four steps from messy workflow to running system
+              From messy process to owned workflow
             </h2>
           </Reveal>
           <Reveal delay={170}>
             <p className="mt-5 max-w-[340px] text-[15.5px] leading-[1.55] text-muted">
-              No discovery theatre. We scope one workflow, build it against real data, and tune it
-              until the runs hold.
+              You bring the current steps, tools, and awkward exceptions. I turn them into a
+              scoped build we can test, review, and hand over.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -27,7 +27,7 @@ export function Process() {
               rel="noreferrer noopener"
               className="mt-8 inline-flex h-11 items-center rounded-full bg-white px-6 text-[14px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
             >
-              Send me your workflow
+              Send me the workflow
             </a>
           </Reveal>
         </div>

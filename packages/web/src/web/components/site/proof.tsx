@@ -1,17 +1,17 @@
-import { ArrowUpRight, Star } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Reveal, SectionHead } from "./primitives";
 import { FIVERR_URL } from "./content";
 
 const TRUST_SIGNALS = [
-  { value: "5.0", label: "Fiverr rating" },
-  { value: "11", label: "reviews" },
-  { value: "Level 2", label: "seller level" },
+  { value: "Feedback", label: "Read current client reviews" },
+  { value: "Services", label: "See current gig details" },
+  { value: "Direct", label: "Message Teddy before ordering" },
 ];
 
 const NEXT_STEPS = [
-  "Scope one workflow before anything is built",
-  "Review a working version against real data",
-  "Publish results only when they are verified",
+  "Describe one repeatable workflow",
+  "Get a fit, scope, or smaller-first-step response",
+  "Start only after the build is agreed",
 ];
 
 export function Proof() {
@@ -19,9 +19,9 @@ export function Proof() {
     <section id="proof" className="glow-soft relative overflow-hidden py-[13vh]">
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
-          eyebrow="Proof"
-          title="Start with a clear record."
-          subtitle="No invented case studies. Verified outcomes get added when they exist; for now, the Fiverr profile is the public record."
+          eyebrow="Verify before you hire"
+          title="Review the public record on Fiverr"
+          subtitle="This page explains the offer. My Fiverr profile gives you the current services and client feedback to inspect before you send the workflow."
         />
 
         <Reveal>
@@ -29,14 +29,14 @@ export function Proof() {
             <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
               <div className="max-w-[560px]">
                 <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-blue-soft">
-                  Platform record
+                  Public platform record
                 </p>
                 <h3 className="mt-4 text-[clamp(24px,3vw,34px)] text-white">
-                  A public profile you can check before you message.
+                  Verify me first. Then bring the real workflow.
                 </h3>
                 <p className="mt-4 max-w-[500px] text-[15px] leading-[1.55] text-muted">
-                  Projects run through Fiverr, where the rating, reviews, and seller level are
-                  visible before a conversation starts.
+                  Projects run through Fiverr, where you can review the current profile, services,
+                  and client feedback before starting a conversation.
                 </p>
               </div>
               <a
@@ -45,7 +45,7 @@ export function Proof() {
                 rel="noreferrer noopener"
                 className="inline-flex h-11 shrink-0 items-center gap-2 rounded-full bg-white px-5 text-[13px] font-medium text-black transition-shadow duration-300 hover:shadow-[0_0_40px_-6px_rgba(196,166,255,0.8)]"
               >
-                View Fiverr profile
+                Check my Fiverr profile
                 <ArrowUpRight className="size-4" />
               </a>
             </div>
@@ -60,9 +60,6 @@ export function Proof() {
                   <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-white/55">
                     {signal.label}
                   </p>
-                  {signal.label === "Fiverr rating" ? (
-                    <Star className="mt-3 size-3.5 fill-blue-soft text-blue-soft" aria-hidden />
-                  ) : null}
                 </div>
               ))}
             </div>

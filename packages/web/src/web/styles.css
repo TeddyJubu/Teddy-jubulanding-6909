@@ -5,7 +5,7 @@
   --font-display: "Inter Tight", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-brand: "Chakra Petch", system-ui, sans-serif;
+  --font-brand: "thrillers", system-ui, sans-serif;
 
   --color-ink: #000000;
   --color-blue-core: #7c4dff;
@@ -124,7 +124,7 @@
 
 .wordmark {
   font-family: var(--font-brand);
-  font-weight: 700;
+  font-weight: 900;
   letter-spacing: -0.03em;
   background: linear-gradient(175deg, #ffc4f2 0%, #b98bff 38%, #6d3ce0 62%, #ffb8ef 100%);
   -webkit-background-clip: text;

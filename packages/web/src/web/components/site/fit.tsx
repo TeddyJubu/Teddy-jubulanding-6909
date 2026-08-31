@@ -8,8 +8,8 @@ export function Fit() {
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="Best fit"
-          title="Who this works for — and who it doesn’t"
-          subtitle="Straight answer up front so neither of us wastes a week finding out."
+          title="Is your workflow ready to build?"
+          subtitle="The strongest starting point repeats often, crosses tools, and has a finish your team can recognize and review."
         />
 
         <div className="mt-14 grid gap-4 md:grid-cols-2">

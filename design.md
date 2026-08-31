@@ -1,6 +1,6 @@
-# Tiblings Studio — Design (Atmos theme)
+# Teddy Jubu — Design (Atmos theme)
 
-Dark, space-themed single-page landing site for Tiblings Studio (Teddy Burtonburger) — custom AI agents and business automation. Web only. Structure follows the Fiverr-focused landing page; visual language follows the Atmos theme with a violet accent instead of blue. Visual direction: near-black canvas, drifting starfield, deep electric-blue glow rising from the bottom of each section, glassy hairline cards, techy mono eyebrows, oversized chamfered wordmark.
+Dark, space-themed single-page landing site for Teddy Jubu — custom AI agents and business automation. Web only. Structure follows the Fiverr-focused landing page; visual language follows the Atmos theme with a violet accent instead of blue. Visual direction: near-black canvas, drifting starfield, deep electric-blue glow rising from the bottom of each section, glassy hairline cards, techy mono eyebrows, oversized chamfered wordmark.
 
 ## Colors (CSS vars in `packages/web/src/web/styles.css`)
 
@@ -31,7 +31,7 @@ Glow recipe: `radial-gradient(115% 78% at 50% 122%, #8b5cf6 0%, #5b21b6 26%, #1d
 All copy lives in `components/site/content.tsx`; every CTA points at the Fiverr profile.
 
 1. Nav — sticky pill nav (Services / How it works / Proof / FAQ) + persistent Fiverr CTA
-2. Hero — status pill with live clock, tagline, CTA, giant TIBLINGS wordmark over the violet glow
+2. Hero — status pill with live clock, tagline, CTA, giant TEDDY JUBU wordmark over the violet glow
 3. Statement — word-by-word scroll reveal of the studio positioning
 4. Problem — sticky heading + 7 numbered pain points
 5. Agent flow — macOS window mockup of a run: request in → research → AI assist → human review → action done, tagged logged / retryable / auditable

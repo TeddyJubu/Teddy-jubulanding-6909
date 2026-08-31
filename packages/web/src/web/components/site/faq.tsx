@@ -12,8 +12,8 @@ export function Faq() {
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
           eyebrow="FAQ"
-          title="Questions before you send the first message"
-          subtitle="Scope, timelines, tooling, and what happens when a run goes wrong."
+          title="Before you send the workflow"
+          subtitle="Practical answers about the build, scope, tools, review, and ownership."
         />
 
         <div className="mt-14 grid gap-4 md:grid-cols-[1fr_320px] md:items-start">
@@ -41,9 +41,8 @@ export function Faq() {
                   </button>
                   <AnimatePresence initial={false}>
                     {isOpen ? (
-                      <motion.div
+                      <motion.section
                         id={answerId}
-                        role="region"
                         aria-labelledby={questionId}
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
@@ -54,7 +53,7 @@ export function Faq() {
                         <p className="px-5 pb-5 text-[13.5px] leading-[1.6] text-white/55 sm:px-6 sm:pr-16">
                           {item.a}
                         </p>
-                      </motion.div>
+                      </motion.section>
                     ) : null}
                   </AnimatePresence>
                 </div>
@@ -67,10 +66,10 @@ export function Faq() {
               <span className="flex size-9 items-center justify-center rounded-xl border border-line bg-white/[0.04] text-blue-soft">
                 <Mail className="size-4" />
               </span>
-              <p className="mt-5 text-[15.5px] text-white">Still unsure it fits?</p>
+              <p className="mt-5 text-[15.5px] text-white">Not sure where to start?</p>
               <p className="mt-2 text-[13.5px] leading-[1.55] text-white/50">
-                Describe the workflow you want gone. You’ll get a straight yes, no, or a smaller
-                first step.
+                Send the trigger, the tools involved, and the part that keeps repeating. I’ll tell
+                you whether it fits this build or needs a smaller first step.
               </p>
               <a
                 href={FIVERR_URL}
@@ -78,7 +77,7 @@ export function Faq() {
                 rel="noreferrer noopener"
                 className="mt-5 inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-4 py-2.5 font-mono text-[11.5px] text-white/80 transition-colors hover:bg-white/[0.07]"
               >
-                Message on Fiverr
+                Send me the workflow
               </a>
             </div>
           </Reveal>

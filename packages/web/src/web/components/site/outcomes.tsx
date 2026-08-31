@@ -2,9 +2,9 @@ import { Reveal, SectionHead } from "./primitives";
 import { OUTCOMES } from "./content";
 
 const SIGNALS = [
-  { label: "Run visibility", note: "every step logged" },
-  { label: "Failure handling", note: "retry, then flag" },
-  { label: "Ownership", note: "yours after handover" },
+  { label: "Run history", note: "see what happened and where" },
+  { label: "Review controls", note: "approve important actions" },
+  { label: "Operating guide", note: "run, review, and pause it" },
 ];
 
 export function Outcomes() {
@@ -12,9 +12,9 @@ export function Outcomes() {
     <section className="glow-bottom relative overflow-hidden py-[13vh]">
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
-          eyebrow="Outcomes"
-          title="What changes once the system is running"
-          subtitle="Less manual repetition, one connected layer, and faster response on the work that earns money."
+          eyebrow="At handover"
+          title="What your team receives"
+          subtitle="The goal is not more AI. It is one working process your team can understand, control, and keep using."
         />
 
         <div className="mt-14 grid gap-4 md:grid-cols-3">

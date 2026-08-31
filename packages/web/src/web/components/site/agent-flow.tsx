@@ -12,6 +12,7 @@ import {
   Search,
 } from "lucide-react";
 import { Reveal, SectionHead } from "./primitives";
+import { BRAND } from "./content";
 
 const SIDEBAR = [
   { icon: LayoutGrid, label: "Runs", active: true },
@@ -22,11 +23,11 @@ const SIDEBAR = [
 ];
 
 const STEPS = [
-  { icon: Inbox, label: "Request in", detail: "Form, inbox or CRM trigger", ms: "0.2s" },
-  { icon: FileSearch, label: "Research", detail: "Pulls context from your systems", ms: "3.1s" },
-  { icon: Bot, label: "AI assist", detail: "Drafts the action against your rules", ms: "5.4s" },
-  { icon: UserCheck, label: "Human review", detail: "Approve, edit or reject", ms: "hold" },
-  { icon: CheckCircle2, label: "Action done", detail: "Written back and logged", ms: "6.0s" },
+  { icon: Inbox, label: "Request in", detail: "Storefront, help desk, form, or CRM", status: "input" },
+  { icon: FileSearch, label: "Gather context", detail: "Pulls approved context from your systems", status: "context" },
+  { icon: Bot, label: "Prepare the action", detail: "Drafts the next step against your rules", status: "draft" },
+  { icon: UserCheck, label: "Human review", detail: "Approve, edit, or reject", status: "review" },
+  { icon: CheckCircle2, label: "Write back", detail: "Completes the handoff and logs the run", status: "logged" },
 ];
 
 const TAGS = ["logged", "retryable", "auditable"];
@@ -36,16 +37,16 @@ export function AgentFlow() {
     <section className="glow-bottom relative overflow-hidden pt-[13vh]">
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
-          eyebrow="Agent runs"
-          title="Every run is visible, reviewable and reversible"
-          subtitle="One request enters, five steps execute, and a human signs off before anything leaves the system."
+          eyebrow="Inside the build"
+          title="Important actions stay visible"
+          subtitle="The workflow handles repeatable steps, pauses where judgment matters, and leaves a record your team can inspect."
         />
 
         <Reveal delay={200}>
           <div className="mt-14 overflow-hidden rounded-t-2xl border border-b-0 border-line bg-[#08080b]/90 backdrop-blur-xl">
             <div className="flex items-center justify-between border-b border-white/[0.06] bg-black/60 px-4 py-2 text-[11.5px] text-white/60">
               <div className="flex items-center gap-4">
-                <span className="font-brand text-[12px] font-semibold text-white">TIBLINGS</span>
+                <span className="font-brand text-[12px] font-black text-white">{BRAND.wordmark}</span>
                 <span>File</span>
                 <span>Edit</span>
                 <span>View</span>
@@ -68,8 +69,8 @@ export function AgentFlow() {
 
                 <div className="grid md:grid-cols-[168px_1fr]">
                   <aside className="border-b border-white/[0.06] px-4 py-5 md:border-b-0 md:border-r">
-                    <p className="font-brand text-[13px] font-semibold tracking-wide text-white">
-                      TIBLINGS
+                    <p className="font-brand text-[13px] font-black tracking-wide text-white">
+                      {BRAND.wordmark}
                     </p>
                     <nav className="mt-5 flex flex-wrap gap-1 md:flex-col">
                       {SIDEBAR.map((item) => (
@@ -89,8 +90,8 @@ export function AgentFlow() {
                   <div className="flex min-h-[380px] flex-col">
                     <div className="flex items-baseline justify-between border-b border-white/[0.06] px-5 py-3.5">
                       <div className="flex items-baseline gap-2">
-                        <p className="text-[12.5px] text-white">Run #2481 — inbound enquiry</p>
-                        <span className="font-mono text-[10px] text-white/35">completed</span>
+                        <p className="text-[12.5px] text-white">Example run — customer request</p>
+                        <span className="font-mono text-[10px] text-white/35">illustrative</span>
                       </div>
                       <span className="flex items-center gap-1.5 font-mono text-[10px] text-blue-soft">
                         <span className="size-[4px] animate-pulse-dot rounded-full bg-blue-soft" />
@@ -113,7 +114,7 @@ export function AgentFlow() {
                                 {s.label}
                               </span>
                               <span className="text-[11.5px] text-white/45">{s.detail}</span>
-                              <span className="font-mono text-[10px] text-white/30">{s.ms}</span>
+                              <span className="font-mono text-[10px] text-white/30">{s.status}</span>
                             </div>
                           </li>
                         ))}

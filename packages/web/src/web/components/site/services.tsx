@@ -8,9 +8,9 @@ export function Services() {
     <section id="services" className="glow-soft relative overflow-hidden py-[13vh]">
       <div className="relative z-10 mx-auto max-w-[1160px] px-6">
         <SectionHead
-          eyebrow="Services"
-          title="Five ways the studio removes manual work"
-          subtitle="Each build is scoped to one workflow, connected to your stack, and handed over documented."
+          eyebrow="The offer"
+          title="One workflow, scoped end to end"
+          subtitle="You bring the current process. I map it, build it, test it with you, and hand it over with the controls your team needs."
         />
 
         <div className="mt-14 grid gap-4 md:grid-cols-2">
@@ -27,7 +27,7 @@ export function Services() {
               <div className="relative grid gap-6 md:grid-cols-[1fr_260px] md:items-end">
                 <div>
                   <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/35">
-                    01 — core
+                    01 — flagship engagement
                   </p>
                   <h3 className="mt-4 max-w-[520px] text-[clamp(24px,3vw,34px)] text-white">
                     {feature.title}
@@ -48,11 +48,11 @@ export function Services() {
                 </div>
 
                 <div className="rounded-xl border border-white/[0.08] bg-black/40 p-4 font-mono text-[10.5px] leading-[1.9] text-white/45">
-                  <p className="text-white/70">agent.run()</p>
-                  <p>→ context: 14 records</p>
-                  <p>→ draft: ready</p>
+                  <p className="text-white/70">workflow.run()</p>
+                  <p>→ trigger: received</p>
+                  <p>→ context: gathered</p>
                   <p>→ review: approved</p>
-                  <p className="text-blue-soft">→ status: done · 6.0s</p>
+                  <p className="text-blue-soft">→ finish: logged · handed off</p>
                 </div>
               </div>
             </div>

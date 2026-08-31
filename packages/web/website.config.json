@@ -1,7 +1,7 @@
 {
     "id": "website",
-    "name": "Runable",
-    "description": "A template for building a React application with Vite, Hono, and Cloudflare Workers",
+    "name": "Teddy Jubu",
+    "description": "Teddy Jubu builds one practical AI or automation workflow at a time for ecommerce and agency operations teams.",
     "url": "https://example.com",
     "hostname": "xyz.runable.site",
     "port": 8080

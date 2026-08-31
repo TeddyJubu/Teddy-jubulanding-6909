@@ -1,123 +1,131 @@
 export const FIVERR_URL = "https://www.fiverr.com/sellers/teddy_bb/";
 
 export const BRAND = {
-  studio: "Tiblings Studio",
+  studio: "Teddy Jubu",
   wordmark: "TEDDY JUBU",
   short: "TEDDY",
   person: "Teddy Jubu",
   role: "AI agent developer & automation engineer",
-  tagline: "Custom AI agents for the work your business repeats.",
+  tagline: "Replace one repetitive operations workflow with a system your team can review and run.",
 };
 
 export const STATEMENT =
-  "I’m Teddy Jubu. I build practical AI agents and automation systems on top of the tools you already run. Research, support, content, reporting, lead generation, admin — wired into one layer that keeps working after the demo ends.";
+  "I’m Teddy Jubu. I build one workflow at a time for ecommerce and agency operations teams — connecting the tools involved, adding human review where judgment matters, and documenting the system so your team can run it.";
 
 export const PROBLEMS = [
-  "Manual work repeats every day and never compounds.",
-  "Data sits in four tools that do not talk to each other.",
-  "Follow-ups slip because nobody owns the handoff.",
-  "Reports get rebuilt by hand every week.",
-  "Inbound leads cool off before anyone replies.",
-  "Off-the-shelf tools force your process into their shape.",
-  "Generic AI demos break the moment real data hits them.",
+  "Customer or client requests arrive without the context needed to act.",
+  "Order, account, or project data is copied between tools by hand.",
+  "Follow-ups depend on someone remembering the next step.",
+  "The same weekly report is rebuilt from the same sources.",
+  "Approvals and handoffs disappear into Slack, email, or a spreadsheet.",
+  "Your tools each work, but the process between them does not.",
+  "AI can produce a draft, but no one can see the rules, failures, or run history.",
 ];
 
 export const SERVICES = [
   {
-    title: "Custom AI agents",
-    desc: "Task-specific agents that read your data, take an action, and log what they did. Scoped to one job, then hardened.",
-    tags: ["scoped", "logged", "auditable"],
+    title: "The One-Workflow Build",
+    desc: "One defined operations process mapped, built, tested against representative cases, and documented for handover.",
+    tags: ["workflow map", "working system", "review + logs"],
     wide: true,
   },
   {
-    title: "Private assistants",
-    desc: "An internal assistant that answers from your documents and systems — not the open web.",
-    tags: ["your data", "role-aware"],
+    title: "Support operations",
+    desc: "Gather context, prepare replies or actions, and route customer work with a clear review point.",
+    tags: ["context", "triage"],
   },
   {
-    title: "Workflow automation",
-    desc: "Multi-step pipelines across CRM, sheets, email, and storage with retries built in.",
-    tags: ["retryable"],
+    title: "Reporting operations",
+    desc: "Move approved source data into a repeatable report without rebuilding the same spreadsheet ritual.",
+    tags: ["scheduled", "traceable"],
   },
   {
-    title: "Reporting pipelines",
-    desc: "Pull, normalize, and publish the numbers on a schedule so nobody rebuilds a deck by hand.",
-    tags: ["scheduled"],
+    title: "Lead & client intake",
+    desc: "Enrich, qualify, and route new enquiries with the context the next person needs to act.",
+    tags: ["qualified", "routed"],
   },
   {
-    title: "Lead & outreach systems",
-    desc: "Qualify inbound, enrich records, and route the good ones to a human within minutes.",
-    tags: ["routed"],
+    title: "Research & admin workflows",
+    desc: "Collect approved information, prepare a useful output, and record what was used and what happened.",
+    tags: ["repeatable", "reviewable"],
   },
 ];
 
 export const OUTCOMES = [
-  { value: "Hours", label: "Repetitive work removed per week" },
-  { value: "One layer", label: "Instead of four disconnected tools" },
-  { value: "Same day", label: "Follow-up on qualified inbound" },
+  { value: "One clear run", label: "The trigger, steps, owner, and finish are defined" },
+  { value: "Review where it matters", label: "Important actions pause for the right person" },
+  { value: "A system your team owns", label: "Controls and handover are part of the build" },
 ];
 
 export const PROCESS = [
   {
     step: "01",
-    title: "Scope the workflow",
-    desc: "I map the exact task, the systems it touches, and what a correct run looks like.",
+    title: "Map the workflow",
+    desc: "We define the trigger, inputs, owner, edge cases, and what a correct finish looks like.",
   },
   {
     step: "02",
-    title: "Build the agent",
-    desc: "A working version against your real data, with guardrails and a full run log.",
+    title: "Build the first version",
+    desc: "I connect the tools involved and build the automation around the way the work actually moves.",
   },
   {
     step: "03",
-    title: "Review together",
-    desc: "You run it on live work. I tune prompts, rules, and edge cases until it holds.",
+    title: "Test real cases",
+    desc: "You review representative runs and decision points. I tighten the rules around the cases that matter.",
   },
   {
     step: "04",
-    title: "Hand over & support",
-    desc: "Documented, monitored, and yours — with support from me while it settles into the team.",
+    title: "Handover the system",
+    desc: "Your team receives the working workflow, plain-language operating guide, and controls to run or pause it.",
   },
 ];
 
 export const FIT = {
   good: [
-    "You have a repeatable workflow that eats hours every week",
-    "Your data lives in tools with an API or an export",
-    "You want a system you own, not another subscription",
-    "You can give feedback on a working version",
+    "You run ecommerce or agency operations with a workflow that repeats",
+    "The process crosses two or more tools, inboxes, sheets, or systems",
+    "You can show the current steps, including where the work gets stuck",
+    "Someone on your team can review representative runs and own the result",
   ],
   bad: [
-    "You need a full SaaS product built from zero",
-    "The process changes shape every single week",
-    "There is no owner on your side to review runs",
-    "You are shopping for the cheapest possible bid",
+    "You need a full SaaS product, mobile app, or entire platform built",
+    "The process changes so often that a correct run cannot yet be defined",
+    "No one can provide source access or review the workflow on your side",
+    "You expect every decision to run autonomously with no human oversight",
   ],
 };
 
 export const FAQS = [
   {
-    q: "What exactly do you build?",
-    a: "Scoped AI agents and automation pipelines: research, support replies, content drafting, reporting, lead qualification, and internal admin work — connected to the tools you already use.",
+    q: "What is included in a One-Workflow Build?",
+    a: "A mapped workflow, the working automation or AI-assisted system, agreed review and failure-handling points, representative test runs, and plain-language handover documentation. The exact scope is agreed before the project starts.",
   },
   {
-    q: "How long does a build take?",
-    a: "A single-workflow agent usually lands in days, not months. Larger multi-system builds get split into phases so something useful ships early.",
+    q: "Which workflow should we start with?",
+    a: "Choose a process that repeats, crosses tools, and already has a recognizable correct finish. Support triage, reporting, client intake, research, and recurring admin are common starting points.",
+  },
+  {
+    q: "Do you only work with ecommerce businesses and agencies?",
+    a: "They are the primary fit for this offer. If another operations team has a repeatable cross-tool workflow, send it over and I will tell you whether the same approach makes sense.",
+  },
+  {
+    q: "How are scope, timing, and price decided?",
+    a: "Projects run through Fiverr. I review the workflow, systems, access, edge cases, and review points before proposing the scope. Timing and price depend on that agreed build, not a generic package promise.",
   },
   {
     q: "Which tools can you connect to?",
-    a: "Anything with an API or a stable export — CRMs, sheets, email, docs, storage, databases, and most SaaS dashboards. If the data can leave, it can be automated.",
+    a: "Storefronts, help desks, CRMs, sheets, email, documents, storage, databases, and other tools with an API or usable export. I check the actual access and data shape before committing to a build.",
   },
   {
-    q: "What happens when the agent gets something wrong?",
-    a: "Every run is logged and retryable, and the steps that matter route through a human before an action is taken. Failures show up as flagged runs, not silent errors.",
+    q: "What happens when something is wrong?",
+    a: "The workflow can log runs, retry recoverable failures, and route important actions for human review. We agree those control points and failure paths before handover.",
   },
   {
     q: "Do I need technical staff to run it?",
-    a: "No. You get plain documentation and a single place to trigger, watch, and pause the system.",
+    a: "Not necessarily. Your team gets a plain-language operating guide and a clear way to run, review, or pause the workflow. Someone still needs to own the business decisions it supports.",
   },
   {
     q: "Am I working with you directly?",
-    a: "Yes — one person, start to finish. You talk to me during scoping, building, review, and handover. Projects run through my Fiverr profile.",
+    a: "Yes. I am Teddy Jubu, and you work with me from scoping through handover. The project runs through my Fiverr profile so the scope, communication, and public platform record stay in one place.",
   },
 ];
