@@ -29,6 +29,10 @@ export default defineConfig(({ mode }) => {
         "@": path.resolve(__dirname, "./src/web"),
       },
     },
+    build: {
+      emptyOutDir: true,
+      outDir: path.resolve(root, "dist/client"),
+    },
     server: {
       port: ports.website,
       strictPort: true,
